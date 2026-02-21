@@ -1,6 +1,8 @@
 # Echo Network Diagnostics
 
-Echo Network Diagnostics is a lightweight Windows utility designed to test and diagnose internet connectivity.
+Lightweight Windows tool for testing network connectivity,
+diagnosing DNS, ping, and internet availability.
+
 
 ## Features
 
